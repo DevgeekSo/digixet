@@ -107,7 +107,7 @@ export default function PricingSection() {
                               className="list-icon w-variant-535fe306-e75c-77a4-7fe6-fe57d45fd01e"
                             />
                             <div className="list-title w-variant-535fe306-e75c-77a4-7fe6-fe57d45fd01e">
-                              15 AI viral reels/shorts per month
+                              08 AI viral reels/shorts per month
                             </div>
                           </div>
                           <div
@@ -249,7 +249,7 @@ export default function PricingSection() {
                               className="list-icon w-variant-76b59f53-6baa-3c6e-acce-7a221e1c3ea9"
                             />
                             <div className="list-title w-variant-76b59f53-6baa-3c6e-acce-7a221e1c3ea9">
-                              30 AI viral reels/shorts per month
+                              15 AI viral reels/shorts per month
                             </div>
                           </div>
                           <div
@@ -263,7 +263,7 @@ export default function PricingSection() {
                               className="list-icon w-variant-76b59f53-6baa-3c6e-acce-7a221e1c3ea9"
                             />
                             <div className="list-title w-variant-76b59f53-6baa-3c6e-acce-7a221e1c3ea9">
-                              30 social creative posts per month
+                              25 social creative posts per month
                             </div>
                           </div>
                           <div
